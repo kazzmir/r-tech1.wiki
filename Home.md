@@ -6,5 +6,5 @@ Notes in order to build under Linux:
 
 
 - after a successfull build, in order to install into /usr/local, you will probably need to run as sudo:
-sudo scons install
+"sudo scons install". 
 It should install all the headers into /usr/local/include/r-tech1, install the lib in /usr/local/lib/libr-tech1.a,  install the pkg config file into /usr/local/lib/pck-config/r-tech1.pc
